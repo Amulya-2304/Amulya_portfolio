@@ -1,0 +1,367 @@
+/* ------------------------------
+   GLOBAL THEME
+------------------------------ */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0b0b0b;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Gold Accent */
+:root {
+    --gold: #d4af37;
+    --gold-light: #f7e27c;
+}
+
+
+/* ------------------------------
+   NAVBAR
+------------------------------ */
+
+.navbar {
+    width: 90%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 300;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+    text-shadow: 0 0 6px var(--gold);
+}
+
+
+/* ------------------------------
+   HERO SECTION
+------------------------------ */
+
+.hero-section {
+    text-align: center;
+    padding-top: 160px;
+    padding-bottom: 100px;
+    position: relative;
+}
+
+/* Subtle gold texture at the TOP using CSS-only gradients */
+.gold-texture-top {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 180px;
+    background: radial-gradient(circle at 50% 0%, rgba(212,175,55,0.35), transparent 70%),
+                radial-gradient(circle at 20% 0%, rgba(247,226,124,0.2), transparent 70%),
+                radial-gradient(circle at 80% 0%, rgba(212,175,55,0.25), transparent 70%);
+    pointer-events: none;
+}
+
+/* Double Gold Border for Circular Photo */
+.photo-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.outer-gold-ring {
+    padding: 4px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-img {
+    width: 215px;
+    height: 215px;
+    border-radius: 50%;
+    border: 2px solid rgba(212,175,55,0.85);
+    object-fit: cover;
+}
+
+.hero-name {
+    font-size: 36px;
+    margin-top: 15px;
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.tagline {
+    font-size: 16px;
+    margin-top: 10px;
+    width: 80%;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+
+/* ------------------------------
+   PROJECTS SECTION
+------------------------------ */
+
+.projects-section {
+    padding: 100px 40px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    color: var(--gold);
+    position: relative;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: #111;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(212,175,55,0.4);
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+    box-shadow: 0 0 18px rgba(212,175,55,0.25);
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: var(--gold);
+}
+
+.tech-stack {
+    margin-top: 8px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.gold-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    color: var(--gold);
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.gold-btn:hover {
+    background: var(--gold);
+    color: #000;
+}
+
+
+/* ------------------------------
+   ABOUT SECTION
+------------------------------ */
+
+.about-section {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+
+/* ------------------------------
+   CONTACT SECTION
+------------------------------ */
+
+.contact-section {
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.social-links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-links a {
+    color: var(--gold);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    text-shadow: 0 0 10px var(--gold);
+}
+
+/* HOME PAGE IMPROVEMENTS */
+
+.short-description {
+    margin-top: 15px;
+    width: 75%;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+.contact-quick {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.contact-quick a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.quick-social {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.quick-social a {
+    color: var(--gold);
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.quick-social a:hover {
+    text-shadow: 0 0 8px var(--gold);
+}
+
+/* -------------------------------------
+   MOBILE VIEW OPTIMIZATION
+------------------------------------- */
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero-name {
+        font-size: 28px;
+    }
+
+    .tagline {
+        font-size: 14px;
+        width: 90%;
+    }
+
+    .short-description {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .profile-img {
+        width: 170px;
+        height: 170px;
+    }
+}
+
+/* Tablet & Smaller Screens */
+@media (max-width: 600px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        display: none; /* hides links on very small phones */
+    }
+
+    /* Optional: Show a simple Home icon instead of full navbar */
+    .navbar .logo {
+        font-size: 20px;
+    }
+
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .hero-name {
+        font-size: 24px;
+    }
+
+    .tagline {
+        font-size: 13px;
+    }
+
+    .short-description {
+        font-size: 13px;
+    }
+
+    .projects-section {
+        padding: 60px 20px;
+    }
+
+    .project-card {
+        padding: 18px;
+    }
+
+    .project-card h3 {
+        font-size: 18px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .social-links,
+    .quick-social {
+        gap: 18px;
+    }
+}

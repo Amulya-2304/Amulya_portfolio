@@ -1,168 +1,351 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amulya Bommaraboina | AI Engineer Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Amulya Bommaraboina — AI Engineer & Python Developer in Berlin. Projects in Generative AI, NLP, and full‑stack development." />
+  <title>Amulya Bommaraboina | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
 
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <meta property="og:title" content="Amulya Bommaraboina | AI Engineer" />
+  <meta property="og:description" content="AI Engineer & Python Developer in Berlin. Projects in Generative AI, NLP, and full‑stack development." />
+  <meta property="og:image" content="og.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://amulya-2304.github.io/Amulya_portfolio/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Amulya Bommaraboina | AI Engineer" />
+  <meta name="twitter:description" content="AI Engineer & Python Developer in Berlin. Generative AI, NLP, and full‑stack projects." />
+  <meta name="twitter:image" content="og.png" />
+
+</head>
 <body>
 
-    <!-- NAVBAR -->
-    <header>
-        <nav class="navbar">
-            <div class="logo">Amulya</div>
-            <ul class="nav-links">
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<div class="section-indicator" aria-label="Section indicator">
+  <a href="#hero" data-section="hero" title="Home"></a>
+  <a href="#about" data-section="about" title="About"></a>
+  <a href="#skills" data-section="skills" title="Skills"></a>
+  <a href="#projects" data-section="projects" title="Projects"></a>
+  <a href="#notes" data-section="notes" title="Notes"></a>
+  <a href="#contact" data-section="contact" title="Contact"></a>
+</div>
 
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary">
+      <a class="logo" href="#hero">Amulya</a>
 
-    <!-- HERO SECTION -->
-<section id="hero" class="hero-section">
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
 
-    <div class="gold-texture-top"></div>
+      <ul id="primary-nav" class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#notes">Notes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <!-- Profile Photo -->
-    <div class="photo-wrapper">
-        <div class="outer-gold-ring">
-            <img src="images/profile.jpg" alt="profile" class="profile-img">
+  <!-- HERO -->
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="gold-texture-top" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="photo-wrapper">
+          <div class="outer-gold-ring">
+            <img src="images/profile.jpg" alt="Portrait of Amulya Bommaraboina" class="profile-img" />
+          </div>
         </div>
-    </div>
 
-    <!-- Name -->
-    <h1 class="hero-name">Amulya Bommaraboina</h1>
+        <h1 class="hero-name">Amulya Bommaraboina</h1>
 
-    <!-- Tagline -->
-    <p class="tagline">
-        AI Engineer | Prompting, Generative AI & NLP Enthusiast | Python Developer | Passionate about Building Intelligent Solutions
-    </p>
+        <p class="tagline">
+          AI Engineer | Prompting, Generative AI &amp; NLP Enthusiast | Python Developer | Passionate about Building Intelligent Solutions
+        </p>
 
-    <!-- Short Description -->
-    <p class="short-description">
-        I am a Berlin-based AI Engineer and Python Developer specializing in building intelligent AI-driven applications.
-        I work with Generative AI, NLP, Fastify, React, Flask and modern backend technologies to create clean, efficient
-        and scalable solutions. Currently completing my internship and enhancing my expertise in industry-level AI
-        and full-stack development.
-    </p>
+        <p class="short-description">
+          Berlin-based AI Engineer and Python Developer focused on building practical, intelligent products.
+          I enjoy combining clean backend engineering with Generative AI and NLP to deliver thoughtful user experiences.
+        </p>
 
-    <!-- Contact Info -->
-    <div class="contact-quick">
-        <p><strong>Email:</strong> <a href="mailto:bommaraboinaamulya@gmail.com">bommaraboinaamulya@gmail.com</a></p>
-        <p><strong>Phone:</strong> <a href="tel:+4917624750455">+49 176 24750455</a></p>
-
-        <div class="quick-social">
-            <a href="https://github.com/Amulya-2304" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/in/amulya-bommaraboina/" target="_blank">LinkedIn</a>
+        <div class="hero-cta" aria-label="Primary actions">
+          <a class="cta-btn" href="mailto:bommaraboinaamulya@gmail.com">Contact</a>
+          <a class="cta-btn" href="https://github.com/Amulya-2304" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="cta-btn" href="https://www.linkedin.com/in/amulya-bommaraboina/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
-    </div>
+      </div>
+    </section>
 
-</section>
+    <!-- ABOUT -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <p class="lead">
+          I build full-stack applications and backend services with a strong focus on AI-driven features (LLMs, NLP, prompt design) and
+          reliable engineering practices. I'm currently completing my internship while improving my portfolio with production-ready projects.
+        </p>
+
+        <div class="chips" aria-label="Core skills">
+          <span class="chip">Python</span>
+          <span class="chip">Flask</span>
+          <span class="chip">Fastify</span>
+          <span class="chip">TypeScript</span>
+          <span class="chip">React</span>
+          <span class="chip">NLP</span>
+          <span class="chip">OpenAI API</span>
+          <span class="chip">SQLite</span>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <article class="panel">
+            <h3 class="panel-title">Core</h3>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">Flask</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">SQL</span>
+              <span class="chip">Git & GitHub</span>
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3 class="panel-title">AI / NLP</h3>
+            <div class="chips">
+              <span class="chip">Prompting</span>
+              <span class="chip">Generative AI</span>
+              <span class="chip">OpenAI API</span>
+              <span class="chip">NLP Parsing</span>
+              <span class="chip">Resume / CV Extraction</span>
+              <span class="chip">Job Matching</span>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3 class="panel-title">Internship Focus</h3>
+            <div class="chips">
+              <span class="chip">TypeScript</span>
+              <span class="chip">Fastify</span>
+              <span class="chip">SQLite</span>
+              <span class="chip">TDD</span>
+              <span class="chip">React</span>
+              <span class="chip">Tailwind</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="skills-note">
+          Each project below includes its own tech stack and key skills used (tags), so recruiters can quickly scan what I’ve worked with.
+        </p>
+      </div>
+    </section>
 
 
-    <!-- PROJECTS SECTION -->
+    <!-- PROJECTS -->
     <section id="projects" class="projects-section">
-        <h2 class="section-title">Featured Projects</h2>
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
 
         <div class="projects-grid">
-
-            <!-- AI Job Bot -->
-            <div class="project-card">
-                <h3>AI Job Application Bot</h3>
-                <p>
-                    A full-stack AI-powered job assistant that scans CVs, fetches jobs using RapidAPI,
-                    generates personalized cover letters using OpenAI, and offers an interactive dashboard.
-                </p>
-                <div class="tech-stack">Python • Flask • NLP • OpenAI • RapidAPI</div>
-
-                <a href="https://github.com/Amulya-2304/AI_JobBot" class="gold-btn" target="_blank">View Code</a>
+          <!-- Featured -->
+          <article class="project-card featured">
+            <div class="project-top">
+              <h3>AI Job Application Bot</h3>
+              <span class="badge">Featured</span>
             </div>
 
-            <!-- Movie Project -->
-            <div class="project-card">
-                <h3>Movie Project</h3>
-                <p>
-                    A dynamic movie listing app created using Python, HTML and CSS as part of Masterschool study modules.
-                </p>
-                <div class="tech-stack">Python • HTML • CSS</div>
-                <a href="https://github.com/Amulya-2304/movie_project" class="gold-btn" target="_blank">View Code</a>
-            </div>
+            <p>
+              Full-stack AI job assistant that parses CVs, fetches jobs via RapidAPI, generates personalized cover letters with OpenAI, and
+              supports a review workflow in a dashboard.
+            </p>
 
-            <!-- MovieWeb Final -->
-            <div class="project-card">
-                <h3>MovieWeb Final</h3>
-                <p>
-                    Improved version of the movie app with enhanced UI, layout, and code structure.
-                </p>
-                <div class="tech-stack">Python • HTML • CSS</div>
-                <a href="https://github.com/Amulya-2304/Movieweb_final" class="gold-btn" target="_blank">View Code</a>
-            </div>
+            <div class="tech-stack">Python • Flask • NLP • OpenAI • RapidAPI</div>
 
-            <!-- Recipes -->
-            <div class="project-card">
-                <h3>Recipes Project</h3>
-                <p>
-                    My first GitHub project, created to practice README writing and basic Git workflows.
-                </p>
-                <div class="tech-stack">HTML • Markdown</div>
-                <a href="https://github.com/Amulya-2304/recipes" class="gold-btn" target="_blank">View Code</a>
+            <div class="chips">
+  <span class="chip">OpenAI API</span>
+  <span class="chip">CV Parsing</span>
+  <span class="chip">Job Search APIs</span>
+  <span class="chip">Cover Letters</span>
+  <span class="chip">Email Automation</span>
+</div>
+<div class="actions">
+              <a class="gold-btn" href="https://github.com/Amulya-2304/AI_JobBot" target="_blank" rel="noreferrer">View Code</a>
             </div>
+          </article>
 
-            <!-- Internship Placeholder -->
-            <div class="project-card">
-                <h3>Insta-Clone Backend (Internship)</h3>
-                <p>
-                    Fastify + TypeScript backend built using Test-Driven Development with SQLite.
-                    (Daily updates will be added.)
-                </p>
-                <div class="tech-stack">Fastify • TypeScript • SQLite • TDD</div>
+          <article class="project-card">
+            <h3>Movie Project</h3>
+            <p>Movie listing web app built using Python, HTML, and CSS as part of my Masterschool learning journey.</p>
+            <div class="tech-stack">Python • HTML • CSS</div>
+            <div class="chips">
+  <span class="chip">Python</span>
+  <span class="chip">Templates</span>
+  <span class="chip">UI Styling</span>
+</div>
+<div class="actions">
+              <a class="gold-btn" href="https://github.com/Amulya-2304/movie_project" target="_blank" rel="noreferrer">View Code</a>
             </div>
+          </article>
 
-            <div class="project-card">
-                <h3>Insta-Clone Frontend (Internship)</h3>
-                <p>
-                    Modern React + Tailwind frontend following clean component architecture.
-                    (Daily updates will be added.)
-                </p>
-                <div class="tech-stack">React • Tailwind • Zustand</div>
+          <article class="project-card">
+            <h3>MovieWeb Final</h3>
+            <p>Enhanced version of the movie app with refined UI, better layout, and cleaner Python logic.</p>
+            <div class="tech-stack">Python • HTML • CSS</div>
+            <div class="chips">
+  <span class="chip">Python</span>
+  <span class="chip">HTML/CSS</span>
+  <span class="chip">Refactoring</span>
+</div>
+<div class="actions">
+              <a class="gold-btn" href="https://github.com/Amulya-2304/Movieweb_final" target="_blank" rel="noreferrer">View Code</a>
             </div>
+          </article>
 
+          <article class="project-card">
+            <h3>Recipes</h3>
+            <p>My first GitHub practice project to learn README writing and clean repository structure.</p>
+            <div class="tech-stack">Markdown • HTML</div>
+            <div class="chips">
+  <span class="chip">Git</span>
+  <span class="chip">README</span>
+  <span class="chip">HTML</span>
+</div>
+<div class="actions">
+              <a class="gold-btn" href="https://github.com/Amulya-2304/recipes" target="_blank" rel="noreferrer">View Code</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Insta Clone Backend</h3>
+            <p>Internship backend project built with Fastify + TypeScript + SQLite using Test-Driven Development.</p>
+            <div class="tech-stack">Fastify • TypeScript • SQLite • TDD</div>
+            <div class="chips">
+  <span class="chip">Fastify</span>
+  <span class="chip">TypeScript</span>
+  <span class="chip">SQLite</span>
+  <span class="chip">TDD</span>
+</div>
+<div class="actions">
+  <a class="gold-btn" href="https://github.com/Amulya-2304/insta-clone-fastify-backend" target="_blank" rel="noreferrer">View Code</a>
+</div>
+          </article>
+
+          <article class="project-card">
+            <h3>Insta Clone Frontend</h3>
+            <p>Internship frontend project using React + Tailwind with reusable components and API integration.</p>
+            <div class="tech-stack">React • Tailwind • Zustand</div>
+            <div class="chips">
+  <span class="chip">React</span>
+  <span class="chip">Tailwind</span>
+  <span class="chip">Router</span>
+  <span class="chip">API Integration</span>
+</div>
+<div class="actions">
+  <a class="gold-btn" href="https://github.com/Amulya-2304/insta-clone-react-frontend" target="_blank" rel="noreferrer">View Code</a>
+</div>
+          </article>
         </div>
+      </div>
     </section>
 
+    <!-- CONTACT -->
 
+    <section id="notes" class="notes-section">
+      <div class="container">
+        <div class="notes-header">
+          <h2 class="section-title">Notes</h2>
+          <span class="notes-subtitle">Weekly notes • Daily updates</span>
+        </div>
 
-    <!-- ABOUT SECTION -->
-    <section id="about" class="about-section">
-        <h2 class="section-title">About Me</h2>
+        <div class="notes-grid">
+          <article class="panel">
+            <div class="panel-head">
+              <h3 class="panel-title">Personal Blog</h3>
+              <span class="mini">Short learning notes</span>
+            </div>
 
-        <p>
-            I am an AI Engineer and Python Developer based in Berlin, Germany.
-            I specialize in Generative AI, NLP, and full-stack application development.
-            My experience includes building intelligent automation tools, AI-powered job search applications,
-            and modern backend/frontend systems.
-        </p>
+            <div class="note-cards">
+              <a class="note-card" href="#" aria-label="Blog post placeholder">
+                <div class="note-meta">JAN 2026</div>
+                <div class="note-title">How I’m building production-ready APIs with Fastify + TDD</div>
+                <div class="note-text">Lessons learned from red–green–refactor, clean boundaries, and making tests drive the design.</div>
+              </a>
+
+              <a class="note-card" href="#" aria-label="Blog post placeholder">
+                <div class="note-meta">JAN 2026</div>
+                <div class="note-title">What I changed to make my AI Job Bot more recruiter-friendly</div>
+                <div class="note-text">Cover letter review flow, applied-jobs tracking, and UX improvements that reduce friction.</div>
+              </a>
+
+              <a class="note-card" href="#" aria-label="Blog post placeholder">
+                <div class="note-meta">JAN 2026</div>
+                <div class="note-title">NLP CV parsing: extracting skills and experience reliably</div>
+                <div class="note-text">Patterns, edge cases, and practical tips for parsing PDFs/DOCX without breaking the UI.</div>
+              </a>
+            </div>
+
+            <p class="notes-tip">
+              (We can replace these with real links later, or keep them as weekly notes.)
+            </p>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h3 class="panel-title">Daily Updates</h3>
+              <span class="mini">Internship progress</span>
+            </div>
+
+            <ul class="updates">
+              <li>
+                <div class="update-date">Today</div>
+                <div class="update-text">Worked on frontend routing + reusable components, and improved API integration error handling.</div>
+              </li>
+              <li>
+                <div class="update-date">Yesterday</div>
+                <div class="update-text">Implemented a new endpoint using TDD (red → green → refactor) and updated DB transactions.</div>
+              </li>
+              <li>
+                <div class="update-date">This week</div>
+                <div class="update-text">Refined project structure, types, and service layers; improved consistency and naming.</div>
+              </li>
+            </ul>
+
+            <p class="notes-tip">
+              Tell me your daily update text and I’ll format it here (clean + recruiter-friendly).
+            </p>
+          </article>
+        </div>
+      </div>
     </section>
-
-
-
-    <!-- CONTACT SECTION -->
+<!-- CONTACT -->
     <section id="contact" class="contact-section">
-        <h2 class="section-title">Get In Touch</h2>
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
 
-        <p>Email: <a href="mailto:bommaraboinaamulya@gmail.com">kunstindia.de@gmail.com</a></p>
-
-        <div class="social-links">
-            <a href="https://github.com/Amulya-2304" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/in/amulya-bommaraboina/" target="_blank">LinkedIn</a>
+        <div class="contact-actions" aria-label="Contact actions">
+          <a class="cta-btn" href="mailto:bommaraboinaamulya@gmail.com">Contact</a>
+          <a class="cta-btn" href="https://github.com/Amulya-2304" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="cta-btn" href="https://www.linkedin.com/in/amulya-bommaraboina/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
+
+        <p class="footer-note">© 2026 Amulya Bommaraboina — Dark/Gold minimal theme • Deployed on GitHub Pages.</p>
+      </div>
     </section>
+  </main>
 
-
+  <script src="app.js" defer></script>
 </body>
 </html>

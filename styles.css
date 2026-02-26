@@ -307,16 +307,20 @@ a{color:inherit}
 .gold-btn{
   display:inline-block;
   padding: 10px 14px;
-  border: 1px solid var(--gold);
-  border-radius: 10px;
+  border: 1px solid rgba(212,175,55,.42);
+  border-radius: 12px;
+  background: rgba(17,17,17,.55);
   color: var(--gold);
   text-decoration:none;
+  cursor:pointer;
   transition:.25s ease;
 }
 
 .gold-btn:hover{
-  background: var(--gold);
-  color:#000;
+  background: rgba(212,175,55,.12);
+  border-color: var(--gold);
+  box-shadow: var(--shadow);
+  color: var(--gold);
 }
 
 .muted{
@@ -471,108 +475,87 @@ a{color:inherit}
   line-height: 1.6;
 }
 
-/* ------------------------------
-   NOTES (BLOG + DAILY UPDATES)
------------------------------- */
-.notes-section{
-  padding: 78px 0;
-}
-
-.notes-header{
+/* ---------- Notes tabs + editor ---------- */
+.notes-tabs{
   display:flex;
-  align-items:baseline;
-  justify-content:space-between;
-  gap: 12px;
-  margin-bottom: 22px;
+  gap:10px;
+  margin-bottom: 14px;
+  justify-content:flex-start;
+  flex-wrap:wrap;
 }
 
-.notes-subtitle{
+.notes-tab{
+  border: 1px solid rgba(212,175,55,.28);
+  background: rgba(17,17,17,.55);
   color: var(--gold);
-  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor:pointer;
+  transition: .25s ease;
+  font-weight: 500;
 }
 
-.notes-grid{
-  display:grid;
-  grid-template-columns: 1.2fr .8fr;
-  gap: 18px;
-}
-
-.note-cards{
-  display:grid;
-  gap: 12px;
-  margin-top: 10px;
-}
-
-.note-card{
-  display:block;
-  text-decoration:none;
-  color: inherit;
-  background: rgba(17,17,17,.75);
-  border: 1px solid rgba(212,175,55,.22);
-  border-radius: 14px;
-  padding: 14px;
-  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
-}
-
-.note-card:hover{
-  transform: translateY(-3px);
-  border-color: var(--gold);
+.notes-tab:hover{
+  border-color: rgba(212,175,55,.55);
   box-shadow: var(--shadow);
 }
 
-.note-meta{
-  color: var(--gold);
-  font-size: 12px;
-  letter-spacing: .4px;
+.notes-tab.active{
+  background: rgba(212,175,55,.12);
+  border-color: rgba(212,175,55,.75);
 }
 
-.note-title{
-  margin-top: 8px;
-  font-weight: 600;
-  color: var(--gold);
-}
+.notes-pane{ display:none; }
+.notes-pane.active{ display:block; }
 
-.note-text{
+.notes-form{
   margin-top: 6px;
-  color: var(--gold);
-  font-size: 13.5px;
-  line-height: 1.55;
-}
-
-.updates{
-  list-style:none;
-  padding: 0;
-  margin: 12px 0 0;
-  display:grid;
-  gap: 12px;
-}
-
-.updates li{
-  padding: 12px;
-  border-radius: 14px;
-  background: rgba(0,0,0,.28);
   border: 1px solid rgba(212,175,55,.18);
+  border-radius: 14px;
+  padding: 14px;
+  background: rgba(0,0,0,.18);
 }
 
-.update-date{
+.form-row{ margin-bottom: 12px; }
+.form-label{
+  display:block;
   font-size: 12px;
   color: var(--gold);
-  letter-spacing: .4px;
+  margin-bottom: 6px;
+  letter-spacing: .2px;
 }
 
-.update-text{
-  margin-top: 6px;
+.form-input, .form-textarea{
+  width:100%;
+  border-radius: 12px;
+  border: 1px solid rgba(212,175,55,.22);
+  background: rgba(17,17,17,.65);
   color: var(--gold);
-  font-size: 13.5px;
-  line-height: 1.55;
+  padding: 10px 12px;
+  outline: none;
 }
 
-.notes-tip{
-  margin-top: 12px;
+.form-input:focus, .form-textarea:focus{
+  border-color: rgba(212,175,55,.75);
+  box-shadow: 0 0 0 3px rgba(212,175,55,.12);
+}
+
+.form-actions{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top: 10px;
+}
+
+/* secondary ghost button */
+.gold-btn.ghost{
+  border-color: rgba(212,175,55,.28);
+  background: transparent;
+}
+.gold-btn.ghost:hover{
+  background: rgba(212,175,55,.10);
   color: var(--gold);
-  font-size: 12.5px;
 }
-
 /* ------------------------------
    RESPONSIVE EXTENSIONS
 ------------------------------ */

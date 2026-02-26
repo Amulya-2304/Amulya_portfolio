@@ -182,21 +182,21 @@
   <span class="chip">Email Automation</span>
 </div>
 <div class="actions">
-              <a class="gold-btn" href="https://github.com/Amulya-2304/AI_JobBot" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="gold-btn" href="https://github.com/Amulya-Bommaraboina/AI_JobBot.git" target="_blank" rel="noreferrer">GitHub</a>
             </div>
           </article>
 
           <article class="project-card">
-            <h3>Movie Project</h3>
-            <p>Movie listing web app built using Python, HTML, and CSS as part of my Masterschool learning journey.</p>
-            <div class="tech-stack">Python • HTML • CSS</div>
+            <h3>Movieweb Application</h3>
+            <p>As part of my Masterschool learning journey created an IMDB clone application using Python, Flask, Html, Css, SQLite.</p>
+            <div class="tech-stack">Python • HTML • CSS • SQLite • Flask</div>
             <div class="chips">
   <span class="chip">Python</span>
   <span class="chip">Templates</span>
   <span class="chip">UI Styling</span>
 </div>
 <div class="actions">
-              <a class="gold-btn" href="https://github.com/Amulya-2304/movie_project" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="gold-btn" href="https://github.com/Amulya-Bommaraboina/Movieweb_application.git" target="_blank" rel="noreferrer">GitHub</a>
             </div>
           </article>
 
@@ -262,90 +262,76 @@
     </section>
 
     <!-- CONTACT -->
+<section id="notes" class="notes-section">
+  <div class="container">
+    <div class="notes-header">
+      <h2 class="section-title">Notes</h2>
+      <span class="notes-subtitle">Weekly notes • Daily updates</span>
+    </div>
 
-    <section id="notes" class="notes-section">
-      <div class="container">
-        <div class="notes-header">
-          <h2 class="section-title">Notes</h2>
-          <span class="notes-subtitle">Weekly notes • Daily updates</span>
+    <!-- Tabs -->
+    <div class="notes-tabs" role="tablist" aria-label="Notes tabs">
+      <button class="notes-tab active" type="button" data-tab="daily" role="tab" aria-selected="true">
+        Daily Updates
+      </button>
+      <button class="notes-tab" type="button" data-tab="weekly" role="tab" aria-selected="false">
+        Weekly Notes
+      </button>
+    </div>
+
+    <div class="notes-grid">
+      <!-- DAILY -->
+      <article class="panel notes-pane active" id="notes-daily" data-pane="daily" role="tabpanel">
+        <div class="panel-head">
+          <h3 class="panel-title">Daily Updates</h3>
+          <span class="mini">Saved in this browser</span>
         </div>
 
-        <div class="notes-grid">
-          <article class="panel">
-            <div class="panel-head">
-              <h3 class="panel-title">Personal Blog</h3>
-              <span class="mini">Short learning notes</span>
-            </div>
+        <form class="notes-form" id="dailyForm">
+          <div class="form-row">
+            <label class="form-label" for="dailyDate">Date</label>
+            <input class="form-input" id="dailyDate" name="dailyDate" type="date" />
+          </div>
 
-            <div class="note-cards">
-              <a class="note-card" href="#" aria-label="Blog post placeholder">
-                <div class="note-meta">JAN 2026</div>
-                <div class="note-title">How I’m building production-ready APIs with Fastify + TDD</div>
-                <div class="note-text">Lessons learned from red–green–refactor, clean boundaries, and making tests drive the design.</div>
-              </a>
+          <div class="form-row">
+            <label class="form-label" for="dailyTitle">Title</label>
+            <input class="form-input" id="dailyTitle" name="dailyTitle" type="text" maxlength="80" placeholder="e.g., Implemented Tagged grid route (TDD)" />
+          </div>
 
-              <a class="note-card" href="#" aria-label="Blog post placeholder">
-                <div class="note-meta">JAN 2026</div>
-                <div class="note-title">What I changed to make my AI Job Bot more recruiter-friendly</div>
-                <div class="note-text">Cover letter review flow, applied-jobs tracking, and UX improvements that reduce friction.</div>
-              </a>
+          <div class="form-row">
+            <label class="form-label" for="dailyText">Update</label>
+            <textarea class="form-textarea" id="dailyText" name="dailyText" rows="4" maxlength="500"
+              placeholder="What did you do today? Keep it recruiter-friendly."></textarea>
+          </div>
 
-              <a class="note-card" href="#" aria-label="Blog post placeholder">
-                <div class="note-meta">JAN 2026</div>
-                <div class="note-title">NLP CV parsing: extracting skills and experience reliably</div>
-                <div class="note-text">Patterns, edge cases, and practical tips for parsing PDFs/DOCX without breaking the UI.</div>
-              </a>
-            </div>
+          <div class="form-actions">
+            <button class="gold-btn" type="submit">Save update</button>
+            <button class="gold-btn ghost" type="button" id="clearAllUpdates">Clear all</button>
+          </div>
 
-            <p class="notes-tip">
+          <p class="notes-tip" id="notesStatus" aria-live="polite"></p>
+        </form>
 
-            </p>
-          </article>
+        <div class="note-cards" id="dailyList"></div>
+      </article>
 
-          <article class="panel">
-            <div class="panel-head">
-              <h3 class="panel-title">Daily Updates</h3>
-              <span class="mini">Internship progress</span>
-            </div>
-
-            <ul class="updates">
-                <li>
-                <div class="update-date">This week</div>
-                <div class="update-text">team work, error handling code review</div>
-              </li>
-              <li>
-                <div class="update-date">Last week</div>
-                <div class="update-text">Worked on frontend routing + reusable components, and improved API integration error handling.</div>
-              </li>
-              <li>
-                <div class="update-date">Last week</div>
-                <div class="update-text">Implemented a new endpoint using TDD (red → green → refactor) and updated DB transactions.</div>
-              </li>
-              <li>
-                <div class="update-date">Last week</div>
-                <div class="update-text">Refined project structure, types, and service layers; improved consistency and naming.</div>
-              </li>
-                <li>
-                <div class="update-date">Mid December</div>
-                <div class="update-text">Started working on Indexing services for an application, Focusing on Hexagonal Architechure, Learning Typescript</div>
-              </li>
-                <li>
-                <div class="update-date">December 1 </div>
-                <div class="update-text">Started internship with webeet.oi</div>
-              </li>
-                <li>
-                <div class="update-date">October</div>
-                <div class="update-text">Completed working on my own AI project AI Job Application Bot(Check it on my projects)</div>
-              </li>
-            </ul>
-
-            <p class="notes-tip">
-
-            </p>
-          </article>
+      <!-- WEEKLY -->
+      <article class="panel notes-pane" id="notes-weekly" data-pane="weekly" role="tabpanel">
+        <div class="panel-head">
+          <h3 class="panel-title">Weekly Notes</h3>
+          <span class="mini">Auto from daily updates</span>
         </div>
-      </div>
-    </section>
+
+        <div class="note-cards" id="weeklyList"></div>
+
+        <p class="notes-tip">
+          Weekly notes are generated automatically from your saved daily updates (grouped by week).
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
     <section id="contact" class="contact-section">
       <div class="container">
